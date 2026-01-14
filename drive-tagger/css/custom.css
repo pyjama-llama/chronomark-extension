@@ -1,0 +1,242 @@
+/* DriveTagger Custom Styles */
+/* Adding to base ChronoMark styles */
+
+/* Sign-in Screen */
+.sign-in-screen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #05070a 0%, #1e293b 100%);
+}
+
+.sign-in-card {
+    text-align: center;
+    padding: 60px 40px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    max-width: 400px;
+}
+
+.logo-large {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--brand);
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.tagline {
+    color: var(--text-muted);
+    margin: 0 0 40px 0;
+    font-size: 1rem;
+}
+
+.btn-large {
+    padding: 16px 32px !important;
+    font-size: 1rem !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.privacy-note {
+    margin-top: 20px;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* User Info */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-sm {
+    padding: 6px 14px !important;
+    font-size: 0.8rem !important;
+}
+
+/* Loading State */
+.loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    gap: 20px;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--border);
+    border-top-color: var(--brand);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-state p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--text-muted);
+}
+
+/* Grid Layout */
+.mode-grid {
+    max-width: 1400px;
+    padding-left: 40px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.mode-grid .spine-dot {
+    display: none;
+}
+
+.mode-grid .timeline-spine {
+    display: none;
+}
+
+/* Card Styles */
+.card-thumb {
+    width: 120px;
+    height: 120px;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.file-icon {
+    font-size: 3rem;
+}
+
+.file-icon-large {
+    font-size: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.card-inner {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card-info-col {
+    flex: 1;
+    min-width: 0;
+}
+
+.card-info-col h3 {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.tag-badge {
+    background: rgba(167, 139, 250, 0.15);
+    color: var(--brand);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border: 1px solid rgba(167, 139, 250, 0.3);
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.action-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.action-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--brand);
+    transform: translateY(-1px);
+}
+
+.favorite-btn.active {
+    background: rgba(255, 215, 0, 0.2);
+    border-color: #ffd700;
+}
+
+.pro-card.is-favorite {
+    border-color: rgba(255, 215, 0, 0.5);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .grid-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-upper {
+        grid-template-columns: 1fr;
+    }
+
+    .mode-timeline {
+        padding-left: 40px;
+    }
+}
